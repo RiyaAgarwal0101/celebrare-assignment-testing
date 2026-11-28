@@ -12,7 +12,7 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import "./style.css";
-const API = "/api";
+const API = import.meta.env.VITE_API_URL || "/api";
 async function call(path, opts = {}) {
   const r = await fetch(API + path, {
     headers: { "Content-Type": "application/json" },
