@@ -543,18 +543,13 @@ function App() {
               </section>
               {import.meta.env.DEV && (
                 <section className="panel demo-panel">
-                  <div className="eyebrow">DEVELOPER DEMO CONTROLS</div>
+                  <div className="eyebrow">DEVELOPER CONTROLS</div>
                   <h3>Simulate bank email</h3>
-                  <p>
-                    These controls are for the local demo only. They do not
-                    initiate a real UPI transfer.
-                  </p>
                   <div className="demo-warning">
-                    <b>DEMO SHORTCUT — REMOVE BEFORE LIVE DEPLOYMENT</b>
+                    <b>Just for testing</b>
                     <span>
-                      This button fakes a successful confirmation after 5
-                      seconds. It does not check your bank, UPI app, or inbox.
-                      Never enable it in production.
+                      Fakes a successful confirmation after 5
+                      seconds.
                     </span>
                   </div>
                   {status?.status === "pending" && (
@@ -565,7 +560,7 @@ function App() {
                     >
                       {demoCountdown
                         ? "◷ Simulating payment…"
-                        : "▶ Demo: unlock photos after 5 seconds"}
+                        : "▶ test: unlock photos after 5 seconds"}
                     </button>
                   )}
                   <button
@@ -603,13 +598,7 @@ function App() {
                   >
                     ◷ Payment after 5 minutes
                   </button>
-                  <div className="security-note">
-                    <ShieldCheck size={17} />
-                    <span>
-                      Only a verified, matching, in-window transaction can
-                      unlock the selected photos.
-                    </span>
-                  </div>
+                 
                 </section>
               )}
             </div>
