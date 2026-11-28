@@ -1,0 +1,11 @@
+From: alerts@yourbank.com
+To: bank-alerts@example.com
+Subject: UPI Payment Credit
+Date: Fri, 28 Nov 2026 09:00:00 +0530
+Message-ID: <clre-test-001@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+UPI payment credited.
+Amount: INR 100.00
+Transaction ID: TEST123456

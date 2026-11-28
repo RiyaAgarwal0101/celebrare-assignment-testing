@@ -1,0 +1,5 @@
+name = "clre-bank-email-ingest"
+main = "src/index.js"
+compatibility_date = "2026-11-28"
+
+# Set secrets with `wrangler secret put` rather than committing credentials.
